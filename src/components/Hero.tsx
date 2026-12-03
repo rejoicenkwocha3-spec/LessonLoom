@@ -3,7 +3,7 @@ import { Arrow, Burst, Sparkle } from "./ui";
 
 function HeroArt() {
   return (
-    <div className="relative mx-auto aspect-[5/4] w-full max-w-[640px]">
+    <div className="relative mx-auto aspect-[4/5] w-full max-w-[640px] sm:aspect-[5/4]">
       <svg viewBox="0 0 640 512" className="absolute inset-0 h-full w-full" aria-hidden>
         <polygon points="40,430 90,250 170,300 250,120 330,200 420,40 480,150 560,110 610,260 590,430 330,462" fill="#FFD9A8" />
         <polygon points="62,420 108,262 176,312 252,142 332,222 418,66 470,166 552,128 592,268 574,418 330,448" fill="#F8B4D9" opacity=".55" />
