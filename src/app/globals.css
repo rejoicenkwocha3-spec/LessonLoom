@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-cream font-sans text-ink antialiased; }
+h1, h2, h3, h4 { @apply font-display tracking-tight; }
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-12; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-[17px] font-semibold transition duration-200 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand/30 disabled:cursor-not-allowed disabled:opacity-60; }
+  .btn-primary { @apply btn bg-brand text-white hover:-translate-y-0.5 hover:bg-brand-600 hover:shadow-card; }
+  .btn-outline { @apply btn border-2 border-brand bg-transparent text-brand hover:bg-brand hover:text-white; }
+  .btn-light { @apply btn bg-white text-brand hover:-translate-y-0.5 hover:shadow-card; }
+  .btn-outline-light { @apply btn border-2 border-white/90 text-white hover:bg-white hover:text-brand; }
+  .eyebrow { @apply font-display text-sm font-semibold uppercase tracking-[0.18em] text-brand; }
+  .input { @apply w-full rounded-lg border border-ink/15 bg-white px-4 py-3 text-base text-ink placeholder:text-ink/40 focus:border-brand focus:outline-none focus:ring-4 focus:ring-brand/15; }
+  .card { @apply rounded-xl2 border border-ink/10 bg-white shadow-card; }
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.prose-ll h1, .prose-ll h2, .prose-ll h3 { @apply mt-6 mb-2 font-bold text-ink; }
+.prose-ll h1 { @apply text-2xl; } .prose-ll h2 { @apply text-xl; } .prose-ll h3 { @apply text-lg; }
+.prose-ll p { @apply my-3 leading-7; }
+.prose-ll ul { @apply my-3 list-disc pl-6; } .prose-ll ol { @apply my-3 list-decimal pl-6; } .prose-ll li { @apply my-1 leading-7; }
+.prose-ll table { @apply my-4 w-full border-collapse text-sm; } .prose-ll th, .prose-ll td { @apply border border-ink/15 p-2 align-top; } .prose-ll th { @apply bg-brand-50; }
+.prose-ll strong { @apply font-semibold; } .prose-ll hr { @apply my-6 border-ink/10; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
